@@ -1,0 +1,29 @@
+html, body {
+  height: 100%; /* Set the height of html and body to 100% */
+  margin: 0; /* Remove default margin */
+  
+  /*background-color: #505081; */
+  padding: 0; /* Remove default padding */
+}
+
+.bgColor{
+  background-color: #0F0E47;
+  width:1340px;
+  height: 1000px;
+  border: 1px solid red;
+    /*background: linear-gradient(to bottom, #0F0E47 20%, #45427d 100%); */
+}
+
+.App {
+  text-align: center;
+  
+  height: 650px;
+  box-sizing: border-box;
+ /* background:linear-gradient(45deg ,#78B7D0, #55679C ,#227B94);*/
+ background-color: #0F0E47;
+ /* display: block;
+ margin-left: 200px;*/
+ 
+
+ 
+}
